@@ -1,0 +1,301 @@
+[
+    {
+        "order_id": "8a1ccf98",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo - Nasser",
+        "item": {
+            "name": "HairGlow Hair Growth Serum",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+97243556678",
+        "cost_delivery": "100",
+        "order_price": "The price for HairGlow Hair Growth Serum is 100 EGP 💰."
+    },
+    {
+        "order_id": "231364da",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo - Nasser",
+        "item": {
+            "name": "HairGlow Hair Growth Serum",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+97243556678",
+        "cost_delivery": "100",
+        "order_price": "The price for HairGlow Hair Growth Serum is 100 EGP 💰."
+    },
+    {
+        "order_id": "89b00a3c",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo - Nasser",
+        "item": {
+            "name": "HairGlow Hair Growth Serum",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+97243556678",
+        "cost_delivery": "100",
+        "order_price": "The price for HairGlow Hair Growth Serum is 100 EGP 💰."
+    },
+    {
+        "order_id": "558b4686",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo - Nasser",
+        "item": {
+            "name": "HairGlow Moisture Shampoo",
+            "size": null,
+            "quantity": 2
+        },
+        "phone": "+98473284374736",
+        "cost_delivery": "100",
+        "order_price": "The price for HairGlow Moisture Shampoo is 105 EGP 💰."
+    },
+    {
+        "order_id": "976aca0f",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo - Nasser City",
+        "item": {
+            "name": "shampoo",
+            "size": null,
+            "quantity": 2
+        },
+        "phone": "+9837456454",
+        "cost_delivery": "100",
+        "order_price": "The price for the HairGlow Hydrating Shampoo is 100 EGP 💰."
+    },
+    {
+        "order_id": "64f3225a",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo - Nasr City",
+        "item": {
+            "name": "HairGlow Moisture Shampoo",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+9722354-654-654",
+        "cost_delivery": "100",
+        "order_price": "The price for HairGlow Moisture Shampoo is 105 EGP 💰."
+    },
+    {
+        "order_id": "d731326e",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo - Nasr City",
+        "item": {
+            "name": "HairGlow Moisture Shampoo",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+9722354-654-654",
+        "cost_delivery": "100",
+        "order_price": "💰 The price for HairGlow Moisture Shampoo is 105 EGP."
+    },
+    {
+        "order_id": "67bb3c16",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo - Nasr City",
+        "item": {
+            "name": "HairGlow Moisture Shampoo",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+9722354-654-654",
+        "cost_delivery": "100",
+        "order_price": "💰 The price for HairGlow Moisture Shampoo is 105 EGP."
+    },
+    {
+        "order_id": "e2e6b4e3",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo - Nasr City",
+        "item": {
+            "name": "HairGlow Moisture Shampoo",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+9722354-654-654",
+        "cost_delivery": "100",
+        "order_price": "💰 The price for HairGlow Moisture Shampoo is 105 EGP."
+    },
+    {
+        "order_id": "dd4fa5d0",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo - Nasser City",
+        "item": {
+            "name": "HairGlow Moisture Shampoo",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+972595344516",
+        "cost_delivery": "100",
+        "order_price": "The price for HairGlow Moisture Shampoo is 105 EGP 💰."
+    },
+    {
+        "order_id": "dff82530",
+        "order_status": "Confirmed",
+        "delivery_location": "Cardiovascular city",
+        "item": {
+            "name": "What's the status of my order?",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+9734646474645",
+        "cost_delivery": "100",
+        "order_price": "We provide delivery to all cities in Egypt. Please share your city so I can give you exact cost and time 🚚"
+    },
+    {
+        "order_id": "dad9d6ed",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo - Nasser City",
+        "item": {
+            "name": "HairGlow Moisture Shampoo",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+984775655343",
+        "cost_delivery": "100",
+        "order_price": "The price for HairGlow Moisture Shampoo is 105 EGP 💰."
+    },
+    {
+        "order_id": "9b1dfea8",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo, Nasr City",
+        "item": {
+            "name": "HairGlow Moisture Shampoo",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+983736454444",
+        "cost_delivery": "100",
+        "order_price": "💰 The price for HairGlow Moisture Shampoo is 105 EGP."
+    },
+    {
+        "order_id": "eada2f4a",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo, Egypt",
+        "item": {
+            "name": "HairGlow Moisture Shampoo",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+973663545455",
+        "cost_delivery": "100",
+        "order_price": "💰 The price for HairGlow Moisture Shampoo is 105 EGP."
+    },
+    {
+        "order_id": "f2d253a1",
+        "order_status": "Confirmed",
+        "delivery_location": "Cardiovascular city",
+        "item": {
+            "name": "HairGlow Moisture Shampoo",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+93874746455",
+        "cost_delivery": "100",
+        "order_price": "💰 The price for HairGlow Moisture Shampoo is 105 EGP."
+    },
+    {
+        "order_id": "7e0ecc91",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo, Nasr City",
+        "item": {
+            "name": "HairGlow Moisture Shampoo",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+9747466465",
+        "cost_delivery": "100",
+        "order_price": "The price for HairGlow Moisture Shampoo is 105 EGP 💰."
+    },
+    {
+        "order_id": "8d852129",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo, Nasser City",
+        "item": {
+            "name": "HairGlow Moisture Shampoo",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+9765555555",
+        "cost_delivery": "100",
+        "order_price": "The price for HairGlow Moisture Shampoo is 105 EGP 💰."
+    },
+    {
+        "order_id": "a21dae9a",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo Nasser",
+        "item": {
+            "name": "HairGlow Repair Serum Plus",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+94877474665",
+        "cost_delivery": "100",
+        "order_price": "The price for HairGlow Repair Serum Plus is 155 EGP 💰."
+    },
+    {
+        "order_id": "2848051d",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo, Nasser City",
+        "item": {
+            "name": "HairGlow Moisture Shampoo",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+9724343655534",
+        "cost_delivery": "100",
+        "order_price": "The price for HairGlow Moisture Shampoo is 105 EGP 💰."
+    },
+    {
+        "order_id": "da3a75e1",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo, Nasser City",
+        "item": {
+            "name": "Ok, I want to make another order",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+9736534343",
+        "cost_delivery": "100",
+        "order_price": "💰 The price for HairGlow products is 100 EGP. If you'd like to make another order, feel free to let me know!"
+    },
+    {
+        "order_id": "f9e65569",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo, Nasr City",
+        "item": {
+            "name": "HairGlow Moisture Shampoo",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+39883838383",
+        "cost_delivery": "100",
+        "order_price": "The price for HairGlow Moisture Shampoo is 105 EGP 💰."
+    },
+    {
+        "order_id": "bdd4687d",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo, Nasr City",
+        "item": {
+            "name": "HairGlow Moisture Shampoo",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+938383838",
+        "cost_delivery": "100",
+        "order_price": "The price for HairGlow Moisture Shampoo is 105 EGP 💰."
+    },
+    {
+        "order_id": "3390a59f",
+        "order_status": "Confirmed",
+        "delivery_location": "Cairo Nasser",
+        "item": {
+            "name": "HairGlow Repair Serum Plus",
+            "size": null,
+            "quantity": 1
+        },
+        "phone": "+947747474",
+        "cost_delivery": "100",
+        "order_price": "The price for HairGlow Repair Serum Plus is 155 EGP 💰."
+    }
+]
